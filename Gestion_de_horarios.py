@@ -11,17 +11,6 @@ Produ
 Admin
 Compu
 """
-Datos_produ = {
-
-}
-
-Datos_admin = {
-
-}
-
-Datos_compu = {
-    
-}
 
 ventana = tk.Tk()
 ventana.title("Gestion de tiempo")
