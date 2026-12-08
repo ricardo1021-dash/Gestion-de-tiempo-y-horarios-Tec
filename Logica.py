@@ -15,6 +15,8 @@ CATALOGO = {
          "sesiones": [(1, 13, 15), (3, 13, 15)]},
          {"nombre": "Comunicación Escrita", "creditos": 2,
           "sesiones": [(2, 15, 17), (4, 15, 17)]},
+          {"nombre": "Comunicaión Oral", "creditos": 1,
+           "sesiones": [(4, 15, 18)]},
 
     
     
@@ -53,6 +55,7 @@ CATALOGO = {
          "sesiones": [(0, 9, 11), (2, 9, 10)]},
     ],
 }
+HORAS_SIN_ESTUDIO = {7, 8, 9}
 
 HORAS_POR_CREDITO = 2
 
@@ -97,7 +100,8 @@ def acomodar_estudio(cursos, hora_inicio=7, hora_fin=21, dias=range(6)):
             dia = dias[i % len(dias)]
             i += 1
             libre = next((h for h in range(hora_inicio, hora_fin)
-                          if (dia, h) not in ocupado), None)
+                          if (dia, h) not in ocupado and h not in HORAS_SIN_ESTUDIO), None)
+                          
             if libre is None:
                 fallos += 1
                 continue
