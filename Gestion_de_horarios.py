@@ -7,7 +7,7 @@ import sys
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QStackedWidget, QWidget, QVBoxLayout,
     QLabel, QComboBox, QPushButton, QTableWidget, QTableWidgetItem,
-    QListWidget, QListWidgetItem, QMessageBox,
+    QListWidget, QListWidgetItem, QMessageBox,QHeaderView, QAbstractItemView, QInputDialog,
 )
 from PySide6.QtGui import QColor
 from PySide6.QtCore import Qt
@@ -79,6 +79,11 @@ class PantallaHorario(QWidget):
         self.tabla = QTableWidget(len(horas), len(DIAS))
         self.tabla.setHorizontalHeaderLabels(DIAS)
         self.tabla.setVerticalHeaderLabels(horas)
+        self.tabla.horizontalHeader().setSectionResizeMode(QHeaderView.ResizeMode.Stretch)
+        self.tabla.verticalHeader().setSectionResizeMode(QHeaderView.ResizeMode.Stretch)
+        self.tabla.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
+        self.tabla.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
+        self.tabla.setWordWrap(True)
         layout.addWidget(self.tabla)
 
     def poner(self, dia, hora, texto, color):
