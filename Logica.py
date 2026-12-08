@@ -1,13 +1,47 @@
 
 CATALOGO = {
     "Ingeniería en Computación": [
-        {"nombre": "Cálculo Diferencial e Integral", "creditos": 4,
-         "sesiones": [(0, 7, 9), (2, 7, 9)]},
+        {"nombre": "Matematica Genneral", "creditos":2,
+         "sesiones": [(1, 7, 9), (3, 7, 9)]},
+        {"nombre": "Matematica Discreta", "creditos": 4,
+         "sesiones": [(1, 15, 17), (3, 15, 17)]},
         {"nombre": "Introducción a la Programación", "creditos": 3,
-         "sesiones": [(1, 9, 11), (3, 9, 11)]},
+         "sesiones": [(2, 7, 9), (4, 7, 9)]},
+         {"nombre": "Taller de Programación", "creditos": 3,
+          "sesiones": [(2, 9, 11), (4, 9, 11)]},
         {"nombre": "Fundamentos de Organización de Computadoras", "creditos": 4,
-         "sesiones": [(0, 13, 15), (3, 13, 15)]},
+         "sesiones": [(1, 13, 15), (3, 13, 15)]},
+         {"nombre": "Comunicación Escrita", "creditos": 2,
+          "sesiones": [(3, 15, 17), (5, 15, 17)]},
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     ],
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     "Ingeniería en Producción": [
         {"nombre": "Química General", "creditos": 3,
          "sesiones": [(1, 7, 9), (4, 7, 8)]},
