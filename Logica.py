@@ -3,6 +3,8 @@ CATALOGO = {
     "Ingeniería en Computación": [
         {"nombre": "Matematica Genneral", "creditos":2,
          "sesiones": [(1, 7, 9), (3, 7, 9)]},
+         {"nombre": "Ingles Basico", "creditos": 2,
+          "sesiones": [(3, 7, 9), (5, 7, 9)]},
         {"nombre": "Matematica Discreta", "creditos": 4,
          "sesiones": [(1, 15, 17), (3, 15, 17)]},
         {"nombre": "Introducción a la Programación", "creditos": 3,
@@ -12,7 +14,7 @@ CATALOGO = {
         {"nombre": "Fundamentos de Organización de Computadoras", "creditos": 4,
          "sesiones": [(1, 13, 15), (3, 13, 15)]},
          {"nombre": "Comunicación Escrita", "creditos": 2,
-          "sesiones": [(3, 15, 17), (5, 15, 17)]},
+          "sesiones": [(2, 15, 17), (4, 15, 17)]},
 
     
     

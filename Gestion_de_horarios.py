@@ -1,5 +1,5 @@
 #Proyecto de gestion de horarios de carrera
-# Proyecto de gestión de horarios de carrera
+
 import os
 os.environ["QT_QPA_PLATFORMTHEME"] = "generic"
 
